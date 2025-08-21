@@ -1,0 +1,45 @@
+0, 1, switch to kernel mode
+1, 2, context saved
+3, 1, find vector 2 in memory position 0x0004
+4, 1, load address 0X0695 into the PC
+5, 8, FORK: copy parent PCB to child PCB
+13, 0, Child process created with PID 12
+13, 2, scheduler called
+15, 1, IRET
+16, 1, switch to kernel mode
+17, 3, context saved
+20, 1, find vector 3 in memory position 0x0006
+21, 1, load address 0X042b into the PC
+22, 10, EXEC: load program1 of size 10Mb
+32, 18, found partition 4 with 10Mb of space
+50, 5, partition 4 marked as occupied
+55, 14, updating PCB with new information
+69, 3, scheduler called
+72, 1, IRET
+73, 100, CPU execution
+173, 1, switch to kernel mode
+174, 3, context saved
+177, 1, find vector 2 in memory position 0x0004
+178, 1, load address 0X0695 into the PC
+179, 13, FORK: copy parent PCB to child PCB
+192, 0, Child process created with PID 13
+192, 2, scheduler called
+194, 1, IRET
+195, 1, switch to kernel mode
+196, 3, context saved
+199, 1, find vector 3 in memory position 0x0006
+200, 1, load address 0X042b into the PC
+201, 5, EXEC: load program2 of size 15Mb
+206, 9, found partition 3 with 15Mb of space
+215, 2, partition 3 marked as occupied
+217, 7, updating PCB with new information
+224, 2, scheduler called
+226, 1, IRET
+227, 1, switch to kernel mode
+228, 1, context saved
+229, 1, find vector 4 in memory position 0x0008
+230, 1, load address 0X0292 into the PC
+231, 41, SYSCALL: run the ISR
+272, 62, transfer data
+334, 22, check for errors
+356, 1, IRET

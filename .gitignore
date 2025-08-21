@@ -1,0 +1,7 @@
+# Ignore temp and system files
+.vscode/
+*.tmp
+~*
+
+# Ignore Word autosave files
+~$*
